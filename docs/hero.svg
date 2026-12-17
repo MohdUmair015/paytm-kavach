@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 190">
+<defs>
+<linearGradient id="metal" x2=".55" y2="1"><stop stop-color="#bdf6ff"/><stop offset=".26" stop-color="#52d0ff"/><stop offset=".54" stop-color="#0589fb"/><stop offset=".79" stop-color="#0652db"/><stop offset="1" stop-color="#59bafc"/></linearGradient>
+<linearGradient id="front" x1=".08" x2=".78" y2=".90"><stop stop-color="#29e0fe"/><stop offset=".38" stop-color="#0ba9fa"/><stop offset=".74" stop-color="#0763ef"/><stop offset="1" stop-color="#0341c7"/></linearGradient>
+<linearGradient id="line" x2="1" y2=".1"><stop stop-color="#6fc2fa" stop-opacity="0"/><stop offset=".48" stop-color="#6fc2fa"/><stop offset=".73" stop-color="#569bff"/><stop offset="1" stop-color="#80bdff" stop-opacity="0"/></linearGradient>
+<linearGradient id="tick" x2=".6" y2="1"><stop stop-color="white"/><stop offset=".6" stop-color="#fafefe"/><stop offset="1" stop-color="#a4e9ff"/></linearGradient>
+<radialGradient id="ball" cx=".28" cy=".17" r=".9"><stop stop-color="#fff"/><stop offset=".35" stop-color="#59ddff"/><stop offset="1" stop-color="#006af1"/></radialGradient>
+<radialGradient id="shadow"><stop stop-color="#0070e8" stop-opacity=".27"/><stop offset="1" stop-color="#449df9" stop-opacity="0"/></radialGradient>
+<path id="s" d="M0-68Q31-51 55-48Q61-47 61-41L60-4Q58 41 4 72Q0 75-5 72Q-59 41-61-4L-62-41Q-62-47-56-48Q-31-51 0-68Z"/>
+<path id="c" d="M-24-3L-7 14L25-21" fill="none" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="star" d="M0-11Q1-1 9 0Q1 1 0 11Q-1 1-9 0Q-1-1 0-11"/>
+</defs>
+<ellipse cx="286" cy="166" rx="97" ry="16" fill="url(#shadow)"/>
+<g fill="none" stroke="url(#line)"><path d="M0 149Q126 59 259 51T486 95" opacity=".55"/><path d="M33 175Q163 57 304 61T474 125" stroke-dasharray="3 6"/><path d="M30 42Q196 171 458 119" opacity=".42"/><ellipse cx="288" cy="96" rx="165" ry="40" transform="rotate(-14 288 96)"/></g>
+<g transform="translate(282 89) rotate(10) skewY(-6) scale(.91 .94)">
+<use href="#s" transform="translate(9 3)" fill="url(#metal)" stroke="#4baaf6" stroke-width="2"/>
+<use href="#s" fill="url(#metal)" stroke="#c3f5ff" stroke-width="2"/>
+<use href="#s" transform="scale(.9)" fill="url(#front)" stroke="#d1faff" stroke-width="1.5"/>
+<path d="M0-60Q-28-45-54-42L-53-4Q-51 34 0 65Z" fill="#b5f6ff" opacity=".15"/>
+<use href="#c" stroke="#0153cf" transform="translate(3 5)" opacity=".56"/><use href="#c" stroke="#80cbff" transform="translate(1 2)"/><use href="#c" stroke="url(#tick)"/>
+</g>
+<g fill="url(#ball)"><circle cx="165" cy="103" r="7"/><circle cx="391" cy="65" r="6"/><circle cx="365" cy="139" r="3"/></g>
+<use href="#star" transform="translate(203 52)" fill="#269df7"/><use href="#star" transform="translate(356 113) scale(.7)" fill="#37bdee"/><use href="#star" transform="translate(375 34) scale(.58)" fill="#006bd9"/>
+</svg>
